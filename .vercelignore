@@ -1,0 +1,11 @@
+.git
+.github
+.manus
+.manus-logs
+drizzle/migrations
+node_modules
+.next
+.vercel
+.env.local
+.env.*.local
+*.log
